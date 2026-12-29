@@ -1,6 +1,32 @@
-.clang*
+# Build outputs & binaries
+build/
+main
+main.exe
+*.o
+*.obj
+*.out
+*.exe
 *.dSYM/
 
+# Simulation logs & generated plots
+*.csv
 data_processing/output/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
 data_processing/.mplconfig/
 .mplconfig/
+
+# Tooling & editors
+.clang*
+.cache/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
